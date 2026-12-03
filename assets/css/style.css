@@ -7,3 +7,91 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 @media(max-width:380px){.metrics{grid-template-columns:1fr;gap:15px}}
+
+
+/* Timeline */
+.timeline {
+  position: relative;
+  list-style: none;
+  margin: 24px 0 8px;
+  padding: 8px 0;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1px;
+  background: #a6b9b3;
+  transform: translateX(-50%);
+}
+.timeline-item {
+  position: relative;
+  width: 50%;
+  margin-bottom: 24px;
+  padding-left: 36px;
+  margin-left: 50%;
+}
+.timeline-item:nth-child(even) {
+  margin-left: 0;
+  padding-left: 0;
+  padding-right: 36px;
+  text-align: right;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: 0;
+  width: 22px;
+  height: 1px;
+  background: #a6b9b3;
+}
+.timeline-item::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 19px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #687573;
+}
+.timeline-item:nth-child(even)::before { left: auto; right: 0; }
+.timeline-item:nth-child(even)::after { left: auto; right: 19px; }
+.timeline-date {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(21px, 2.6vw, 28px);
+  line-height: 1.15;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.timeline-end {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.timeline-content p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+@media (max-width: 780px) {
+  .timeline::before { left: 8px; }
+  .timeline-item, .timeline-item:nth-child(even) {
+    width: 100%;
+    margin-left: 0;
+    padding-left: 44px;
+    padding-right: 0;
+    text-align: left;
+  }
+  .timeline-item::before, .timeline-item:nth-child(even)::before { left: 8px; right: auto; }
+  .timeline-item::after, .timeline-item:nth-child(even)::after { left: 27px; right: auto; }
+}
