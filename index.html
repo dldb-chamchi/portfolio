@@ -12,116 +12,126 @@
   <a class="skip" href="#content">본문 바로가기</a>
   <aside class="sidebar">
     <div class="identity">
-      <a class="monogram" href="index.html" aria-label="Home">&lt;/&gt;</a>
-      <a class="brand" href="index.html">Developer Portfolio</a>
-      <p class="tagline">Backend &amp; Software Engineering</p>
+      <a class="brand" href="index.html">LIM AHRI</a>
     </div>
     <nav aria-label="주 메뉴">
-      <a href="index.html" class="active" aria-current="page">Home</a>
-      <a href="about/index.html">About Me</a>
-      <a href="experience/index.html">Experience</a>
-      <a href="projects/index.html">Projects</a>
-      <a href="blog/index.html">Tech Blog</a>
-      <a href="awards/index.html">Awards</a>
+      <a href="#home" class="active" aria-current="page">Home</a>
+      <a href="#timeline">Timeline</a>
+      <a href="projects/index.html" data-section="projects">Projects</a>
+      <a href="#etc">ETC</a>
+      <a href="#blog">Tech Blog</a>
     </nav>
     <div class="side-bottom">
       <a class="github" href="https://github.com/dldb-chamchi">GitHub <span aria-hidden="true">↗</span></a>
       <small>HTML · CSS · JavaScript</small>
     </div>
   </aside>
-  <main id="content" class="main"><div class="content">
-<section class="hero">
-  <p class="eyebrow">Software Developer · Portfolio</p>
-  <h1>Hello, World!</h1>
+  <main id="content" class="main home-main"><div class="content">
+<section class="hero" id="home">
+  <h1>안녕하세요, 개발자 임아리입니다.</h1>
   <h2>불편함을 발견하고 기술로 개선하는 개발자</h2>
   <p class="lead">웹 서비스의 설계와 개발부터 배포, 운영까지 경험했습니다. 실제 사용자의 문제를 해결하고 더 나은 시스템을 만드는 데 관심이 있습니다.</p>
   <a class="action" href="about/index.html">About me →</a>
 </section>
-<section class="section">
-  <div class="section-head"><h2>Experience</h2><a href="experience/index.html">자세히 보기 →</a></div>
-  <div class="experience"><span class="meta">Internship</span><div><h3>한국원자력연구원</h3><p>로봇 제어 소프트웨어 개발 · 웹 인터페이스 및 자동화 기능 구현</p></div></div>
-</section>
-<section class="section">
+<section class="section home-section" id="timeline">
   <div class="section-head"><h2>Timeline</h2></div>
   <ol class="timeline">
     <li class="timeline-item">
       <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2026-09">2026.09</time></span>
-        <p>2026년 프로그래밍 경시대회 동상</p>
+        <span class="timeline-date"><time datetime="2026-06">2026.06</time></span><span class="timeline-end">~ <time datetime="2026-12">2026.12</time></span>
+        <p>한국원자력연구원 로봇응용연구실 인턴</p><a class="timeline-link" href="experience/index.html">상세 보기 →</a>
       </div>
     </li>
     <li class="timeline-item">
       <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2026-06">2026.06</time></span>
-        <span class="timeline-end">~ <time datetime="2026-12">2026.12</time></span>
-        <p>한국원자력연구원 로봇응용연구실 인턴</p>
-      </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2025-09">2025.09</time></span>
-        <p>2025년 제12회 프로그래밍 경시대회 동상</p>
-      </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2025-03">2025.03</time></span>
-        <span class="timeline-end">~ <time datetime="2025-08">2025.08</time></span>
+        <span class="timeline-date"><time datetime="2025-03">2025.03</time></span><span class="timeline-end">~ <time datetime="2025-08">2025.08</time></span>
         <p>BCSD Backend Beginner</p>
       </div>
     </li>
     <li class="timeline-item">
       <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2024-10">2024.10</time></span>
-        <p>2024년 제11회 프로그래밍 경시대회 동상</p>
-      </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2023-09">2023.09</time></span>
-        <p>2023년 제10회 프로그래밍 경시대회 동상</p>
-      </div>
-    </li>
-    <li class="timeline-item">
-      <div class="timeline-content">
-        <span class="timeline-date"><time datetime="2023-03">2023.03</time></span>
-        <p>한국기술교육대학교 컴퓨터공학부 입학</p>
+        <span class="timeline-date"><time datetime="2023-03">2023.03</time></span><span class="timeline-end">~ <time datetime="2024-08">2024.08</time></span>
+        <p>씨앗 알고리즘 소모임</p>
       </div>
     </li>
   </ol>
 </section>
-<section class="section">
-  <div class="section-head"><h2>Selected Projects</h2><a href="projects/index.html">전체 프로젝트 →</a></div>
-  <div class="project-list">
-  <a class="project" href="projects/armstrong/index.html">
-    <span class="num">01</span>
-    <div><h3>Armstrong Control Center</h3><p>로봇 제어 기능의 웹 통합 및 반복 작업 자동화</p>
-    <div class="tags"><span class="tag">Python</span><span class="tag">ROS 2</span><span class="tag">JavaScript</span></div></div>
-    <span class="arrow" aria-hidden="true">↗</span>
-  </a>
-  <a class="project" href="projects/course-registration/index.html">
-    <span class="num">02</span>
-    <div><h3>수강신청 연습 서비스</h3><p>실제 사용자를 위한 수강신청 시뮬레이션 웹 서비스</p>
-    <div class="tags"><span class="tag">Web</span><span class="tag">서비스 운영</span></div></div>
-    <span class="arrow" aria-hidden="true">↗</span>
-  </a>
-  <a class="project" href="projects/discord-bot/index.html">
-    <span class="num">03</span>
-    <div><h3>Discord Study Bot</h3><p>공부 시간 기록 및 스터디 운영 자동화</p>
-    <div class="tags"><span class="tag">Discord</span><span class="tag">Notion API</span><span class="tag">GitHub Actions</span></div></div>
-    <span class="arrow" aria-hidden="true">↗</span>
-  </a>
-  <a class="project" href="projects/care-app/index.html">
-    <span class="num">04</span>
-    <div><h3>인지장애 케어 서비스</h3><p>졸업설계 · 일상 기록을 돕는 케어 앱의 백엔드</p>
-    <div class="tags"><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">AWS</span></div></div>
-    <span class="arrow" aria-hidden="true">↗</span>
-  </a>
-</div>
+<section class="section home-section" id="projects">
+  <div class="section-head"><h2>Projects</h2><a class="project-all" href="projects/index.html">전체 프로젝트 →</a></div>
+  <div class="project-rows">
+  <article class="project-row">
+    <span class="project-kind">인턴 프로젝트</span>
+    <h3><a href="projects/armstrong/index.html">Armstrong Control Center</a></h3>
+    <p class="project-summary">로봇 제어 기능을 웹으로 통합하고 반복적인 작업을 자동화하는 통합 제어 시스템입니다.</p>
+    <p class="project-result">로봇 제어 인터페이스 및 자동 영점 설정 개선</p>
+    
+    <a class="project-more" href="projects/armstrong/index.html" aria-label="Armstrong Control Center 자세히 보기">자세히 보기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="project-row">
+    <span class="project-kind">개인 프로젝트</span>
+    <h3><a href="projects/course-registration/index.html">수강신청 연습 서비스</a></h3>
+    <p class="project-summary">실제 수강신청과 유사한 화면에서 과목 검색과 신청을 미리 연습할 수 있는 웹 서비스입니다.</p>
+    <p class="project-result">방문자 1,770명 · 페이지뷰 23,000회</p>
+    
+    <a class="project-more" href="projects/course-registration/index.html" aria-label="수강신청 연습 서비스 자세히 보기">자세히 보기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="project-row">
+    <span class="project-kind">개인 프로젝트</span>
+    <h3><a href="projects/discord-bot/index.html">Discord Study Bot</a></h3>
+    <p class="project-summary">디스코드 음성 채널에서 공부 시간을 기록하고 알림과 스터디 운영을 자동화하는 봇입니다.</p>
+    <p class="project-result">배포 시간 5분 → 10초</p>
+    
+    <a class="project-more" href="projects/discord-bot/index.html" aria-label="Discord Study Bot 자세히 보기">자세히 보기 <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="project-row">
+    <span class="project-kind">졸업설계</span>
+    <h3><a href="projects/care-app/index.html">인지장애 케어 서비스</a></h3>
+    <p class="project-summary">경도인지장애 환자의 일상 기록을 지원하는 앱으로, 백엔드 API 및 데이터베이스를 담당했습니다.</p>
+    <p class="project-result">API·DB 설계 및 AWS 배포</p>
+    
+    <a class="project-more" href="projects/care-app/index.html" aria-label="인지장애 케어 서비스 자세히 보기">자세히 보기 <span aria-hidden="true">→</span></a>
+  </article>
+  </div>
 </section>
-<section class="section">
-  <div class="section-head"><h2>Impact</h2></div>
-  <div class="metrics"><div class="metric"><strong>1,770</strong><span>수강신청 서비스 방문자</span></div><div class="metric"><strong>23,000</strong><span>수강신청 서비스 페이지뷰</span></div><div class="metric"><strong>5분 → 10초</strong><span>스터디 봇 배포 시간</span></div></div>
+<section class="section home-section" id="etc">
+  <div class="section-head"><h2>ETC</h2></div>
+  <div class="etc-grid">
+    <section class="etc-group" id="skills" aria-labelledby="etc-skills-title">
+      <h3 id="etc-skills-title">Tech Stack</h3>
+      <dl class="skill-list">
+  <div><dt>Backend</dt><dd>Java · Spring Boot · Python</dd></div>
+  <div><dt>Database</dt><dd>MySQL · 데이터베이스 설계</dd></div>
+  <div><dt>Frontend</dt><dd>HTML · CSS · JavaScript</dd></div>
+  <div><dt>Infrastructure</dt><dd>AWS · Linux · GitHub Actions</dd></div>
+  <div><dt>Robotics</dt><dd>ROS 2 · 웹 기반 로봇 제어</dd></div>
+</dl>
+    </section>
+    <section class="etc-group" id="education" aria-labelledby="etc-education-title">
+      <h3 id="etc-education-title">Education</h3>
+      <div class="etc-entry"><time datetime="2023-03">2023.03</time><div><strong>한국기술교육대학교</strong><p>컴퓨터공학부 입학</p></div></div>
+    </section>
+    <section class="etc-group" id="certifications" aria-labelledby="etc-certifications-title">
+      <h3 id="etc-certifications-title">Certifications</h3>
+      <p class="etc-empty">추가 예정</p>
+    </section>
+    <section class="etc-group" id="languages" aria-labelledby="etc-languages-title">
+      <h3 id="etc-languages-title">Languages</h3>
+      <p class="etc-empty">추가 예정</p>
+    </section>
+    <section class="etc-group etc-wide" id="awards" aria-labelledby="etc-awards-title">
+      <h3 id="etc-awards-title">Awards</h3>
+      <ul class="award-list">
+  <li><time datetime="2026-09">2026.09</time><span>2026년 프로그래밍 경시대회</span><strong>동상</strong></li>
+  <li><time datetime="2025-09">2025.09</time><span>2025년 제12회 프로그래밍 경시대회</span><strong>동상</strong></li>
+  <li><time datetime="2024-10">2024.10</time><span>2024년 제11회 프로그래밍 경시대회</span><strong>동상</strong></li>
+  <li><time datetime="2023-09">2023.09</time><span>2023년 제10회 프로그래밍 경시대회</span><strong>동상</strong></li>
+</ul>
+    </section>
+  </div>
+</section>
+<section class="section home-section" id="blog">
+  <div class="section-head"><h2>Tech Blog</h2><a href="blog/index.html">블로그 →</a></div>
+  <p class="home-note">개발하면서 겪은 문제와 해결 과정을 기록합니다.</p>
 </section>
     <footer>© <span data-year>2026</span> Developer Portfolio</footer>
   </div></main>

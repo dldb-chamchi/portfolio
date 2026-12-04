@@ -12,17 +12,14 @@
   <a class="skip" href="#content">본문 바로가기</a>
   <aside class="sidebar">
     <div class="identity">
-      <a class="monogram" href="../../index.html" aria-label="Home">&lt;/&gt;</a>
-      <a class="brand" href="../../index.html">Developer Portfolio</a>
-      <p class="tagline">Backend &amp; Software Engineering</p>
+      <a class="brand" href="../../index.html">LIM AHRI</a>
     </div>
     <nav aria-label="주 메뉴">
-      <a href="../../index.html">Home</a>
-      <a href="../../about/index.html">About Me</a>
-      <a href="../../experience/index.html">Experience</a>
-      <a href="../index.html" class="active">Projects</a>
-      <a href="../../blog/index.html">Tech Blog</a>
-      <a href="../../awards/index.html">Awards</a>
+      <a href="../../index.html#home">Home</a>
+      <a href="../../index.html#timeline">Timeline</a>
+      <a href="../index.html" class="active" aria-current="page">Projects</a>
+      <a href="../../index.html#etc">ETC</a>
+      <a href="../../index.html#blog">Tech Blog</a>
     </nav>
     <div class="side-bottom">
       <a class="github" href="https://github.com/dldb-chamchi">GitHub <span aria-hidden="true">↗</span></a>
@@ -30,26 +27,38 @@
     </div>
   </aside>
   <main id="content" class="main"><div class="content">
-<article class="article">
-  <p class="eyebrow">Personal Project</p>
+<article class="article project-detail">
+  <a class="project-back" href="../index.html">← 프로젝트 목록</a>
+  <p class="eyebrow">개인 프로젝트</p>
   <h1>Discord Study Bot</h1>
-  <p class="lead">스터디 시간 기록 및 운영 자동화</p>
+  <p class="lead">디스코드 음성 채널에서 공부 시간을 기록하고 알림과 스터디 운영을 자동화하는 봇입니다.</p>
+  <div class="project-detail-summary"><strong>주요 성과 및 담당 업무</strong><p>배포 시간 5분 → 10초</p><div class="tags"><span class="tag">Discord</span><span class="tag">Notion API</span><span class="tag">GitHub Actions</span></div></div>
+  <nav class="project-detail-nav" aria-label="프로젝트 목차"><a href="#detail-1">프로젝트 개요</a><a href="#detail-2">주요 기능</a><a href="#detail-3">문제 해결 과정</a><a href="#detail-4">개발 성과</a><a href="#detail-5">관련 링크</a></nav>
   <div class="article-body">
-<h2>Overview</h2>
+    <section class="project-detail-section" id="detail-1">
+      <h2>프로젝트 개요</h2>
 <p>디스코드 음성 채널 활동을 기반으로 공부 시간을 기록하고 스터디 운영을 돕는 봇을 개발했습니다.</p>
-<h2>Main Features</h2>
+    </section>
+    <section class="project-detail-section" id="detail-2">
+      <h2>주요 기능</h2>
 <ul>
 <li>입장 및 퇴장 기록, 주간 공부 시간 집계</li>
 <li>짧은 이탈을 고려한 유예 시간 처리</li>
 <li>알림 및 Notion 캘린더 연동</li>
 </ul>
-<h2>Problem &amp; Solution</h2>
+    </section>
+    <section class="project-detail-section" id="detail-3">
+      <h2>문제 해결 과정</h2>
 <p>반복적인 배포 과정의 비효율을 개선하기 위해 GitHub Actions를 활용한 자동 배포 환경을 구성했습니다.</p>
-<h2>Impact</h2>
+    </section>
+    <section class="project-detail-section" id="detail-4">
+      <h2>개발 성과</h2>
 <p>배포 소요 시간을 약 5분에서 10초로 단축했습니다.</p>
-<h2>Links</h2>
+    </section>
+    <section class="project-detail-section" id="detail-5">
+      <h2>관련 링크</h2>
 <p><a href="https://github.com/dldb-chamchi/discord-bot-time">GitHub Repository</a></p>
-
+    </section>
   </div>
 </article>
     <footer>© <span data-year>2026</span> Developer Portfolio</footer>
