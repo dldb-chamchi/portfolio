@@ -415,3 +415,6 @@
   .home-main #projects .proj-points li::before { top: .7em; width: 5px; height: 5px; }
 }
 @media (min-width: 781px) { .home-main #projects .project-rows { row-gap: clamp(6px, 1.6vh, 18px); } }
+
+/* Home project cards: no title arrow */
+.home-main .project-row h3::after { content: none; }
