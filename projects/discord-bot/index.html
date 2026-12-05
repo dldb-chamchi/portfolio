@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="스터디 시간 기록 및 운영 자동화">
-  <title>Discord Study Bot · Developer Portfolio</title>
+  <title>Discord Study Bot - Developer Portfolio</title>
   <link rel="stylesheet" href="../../assets/css/style.css">
   <script defer src="../../assets/js/main.js"></script>
 </head>
@@ -44,7 +44,7 @@
         <li>도입 전 대비 <strong>스터디 참여율 3.8배 증가</strong>, <strong>1년 4개월 넘게 운영</strong> 중입니다.</li>
         <li><strong>GitHub Actions + SSH 자동 배포</strong>를 구성하고 Docker Compose 재빌드 스크립트로 연결해, <strong>배포 시간을 2분에서 10초로 단축</strong>했습니다.</li>
         <li><strong>Notion API 연동</strong>으로 30분 이상 공부한 세션을 일정 DB에 자동 기록해 캘린더로 확인할 수 있게 했습니다.</li>
-        <li>Notion 기능 요청·게시판 DB를 <strong>60초 간격 polling</strong>으로 감시해 변경 사항을 Discord 채널로 알렸습니다.</li>
+        <li>Notion 기능 요청과 게시판 DB를 <strong>60초 간격 polling</strong>으로 감시해 변경 사항을 Discord 채널로 알렸습니다.</li>
         <li>퇴장 후 2분간 재입장을 기다리는 <strong>유예 시간 처리</strong>로 네트워크 끊김 등 짧은 이탈이 기록을 끊지 않게 했습니다.</li>
         <li>봇 재시작 시 최신 커밋 내용을 담은 배포 완료 알림을 보내 배포 결과를 바로 확인하도록 했습니다.</li>
       </ul>
@@ -52,14 +52,15 @@
     <dt>주요 기능</dt>
     <dd>
       <ul>
-        <li>음성 채널 입장·퇴장 감지와 사용자별 체류 시간 누적</li>
+        <li>음성 채널 입장과 퇴장 감지와 사용자별 체류 시간 누적</li>
         <li>매주 일요일 23:00 주간 공부 시간 리포트 전송</li>
         <li>매일 12:00 공부 알림, 3일 이상 기록이 없는 멤버 알림</li>
-        <li>Notion DB 변경 감지 알림, <code>!이름</code> 멘션 단축, 메뉴 랜덤 추천</li>
+        <li>Notion 일정 DB에 공부 기록 자동 저장</li>
+        <li>Notion DB 변경 감지 알림</li>
       </ul>
       <div class="pd-shots">
         <figure class="shot"><img src="../../assets/images/projects/discord-bot/calendar.png" alt="Notion 캘린더에 주간 공부 기록이 자동으로 쌓인 화면" loading="lazy"><figcaption>Notion 캘린더에 자동으로 기록되는 주간 공부 시간</figcaption></figure>
-        <figure class="shot"><img src="../../assets/images/projects/discord-bot/study-end.png" alt="공부 일정 종료 시 봇이 보내는 알림" loading="lazy"><figcaption>공부 종료 시 시작·종료 시각 알림</figcaption></figure>
+        <figure class="shot"><img src="../../assets/images/projects/discord-bot/study-end.png" alt="공부 일정 종료 시 봇이 보내는 알림" loading="lazy"><figcaption>공부 종료 시 시작과 종료 시각 알림</figcaption></figure>
         <figure class="shot"><img src="../../assets/images/projects/discord-bot/deploy.png" alt="GitHub Actions 배포 완료 후 봇이 보내는 알림" loading="lazy"><figcaption>자동 배포 완료 알림 (최신 커밋 내용 포함)</figcaption></figure>
       </div>
     </dd>
