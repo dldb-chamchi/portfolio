@@ -306,3 +306,9 @@
 @media (min-width: 781px) and (max-height: 820px) {
   .home-main .timeline-item, .home-main .timeline-item:nth-child(even) { margin-bottom: 18px; }
 }
+
+/* ETC: Tech Stack on the left, Education and Certifications stacked on the right */
+@media (min-width: 781px) {
+  .etc-group#skills { grid-row: span 2; }
+}
+.etc-entry time { min-width: 9.5em; }
