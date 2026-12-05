@@ -359,3 +359,18 @@
 .proj-points li { position: relative; padding: 5px 0 5px 22px; font-size: calc(14px + 3.5pt); color: var(--muted); }
 .proj-points li::before { content: ""; position: absolute; left: 0; top: 1.05em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .proj-points strong { color: var(--ink); font-weight: 700; }
+
+/* Project detail (flat): label column + content, no section dividers */
+.pd-flat { max-width: 960px; }
+.pd-list { display: grid; grid-template-columns: 160px minmax(0, 1fr); gap: 28px 32px; margin: 32px 0 0; }
+.pd-list dt { font-size: calc(13px + 3.5pt); font-weight: 700; color: var(--accent); padding-top: 3px; }
+.pd-list dd { margin: 0; font-size: calc(15px + 3.5pt); line-height: 1.75; }
+.pd-list p { margin: 0; }
+.pd-list ul { margin: 0; padding-left: 20px; }
+.pd-list li { margin-bottom: 6px; }
+.pd-list code { font-size: .9em; background: #eef3f1; padding: 1px 6px; border-radius: 4px; }
+.pd-stack { display: flex; flex-wrap: wrap; gap: 6px 18px; font-weight: 650; }
+.pd-links { display: flex; flex-wrap: wrap; gap: 6px 24px; }
+.pd-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.pd-shots .shot:first-child { grid-column: 1 / -1; }
+@media (max-width: 780px) { .pd-list { grid-template-columns: 1fr; gap: 8px; } .pd-list dd { margin-bottom: 20px; } .pd-shots { grid-template-columns: 1fr; } }
