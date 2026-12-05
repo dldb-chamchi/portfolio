@@ -331,3 +331,5 @@
 /* Project title is the single link; arrow signals it */
 .home-main .project-row h3::after { content: " →"; color: var(--accent); font-weight: 400; transition: margin-left .15s; }
 .home-main .project-row:hover h3::after { margin-left: 4px; }
+.project-directory-list .project-row h3::after { content: " →"; color: var(--accent); font-weight: 400; }
+.project-directory-list .project-row h3 a::after { content: ""; position: absolute; inset: 0; }
