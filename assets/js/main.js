@@ -11,7 +11,12 @@ document.querySelectorAll("[data-year]").forEach((element) => {
   const sections = links.map(link => document.getElementById(link.dataset.section || link.hash.slice(1)));
   function sync() {
     let active = 0;
-    sections.forEach((section, i) => { if (section && section.getBoundingClientRect().top <= 100) active = i; });
+    let activeTop = -Infinity;
+    sections.forEach((section, i) => {
+      if (!section) return;
+      const top = section.getBoundingClientRect().top;
+      if (top <= 100 && top > activeTop + 1) { active = i; activeTop = top; }
+    });
     if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) active = links.length - 1;
     links.forEach((link, i) => {
       link.classList.toggle('active', i === active);
