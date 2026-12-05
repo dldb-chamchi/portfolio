@@ -274,3 +274,19 @@
   .home-main .timeline-item, .home-main .timeline-item:nth-child(even) { margin-bottom: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { html:has(.home-main) { scroll-snap-type: none; } }
+
+/* Projects: numbered list instead of boxed panels */
+.project-links { margin: 20px 0 0; }
+.repo-link { display: inline-block; padding: 6px 16px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font-weight: 600; font-size: calc(13px + 1.5pt); }
+.repo-link:hover { background: var(--ink); color: #fff; }
+
+.home-main .project-rows { counter-reset: proj; gap: 8px 48px; }
+.home-main .project-row, .home-main .project-row:first-child, .home-main .project-row:last-child {
+  counter-increment: proj; border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: none; box-shadow: none; padding: 16px 0 12px;
+}
+.home-main .project-row:hover { border-color: var(--accent); box-shadow: none; transform: none; }
+.home-main .project-row::before { content: counter(proj, decimal-leading-zero); font: 600 calc(12px + 1.5pt)/1 monospace; color: var(--muted); margin-bottom: 10px; }
+.home-main .project-kind { padding: 0; background: none; border-radius: 0; color: var(--accent); }
+.home-main .project-row h3 { margin: 4px 0 8px; }
+.home-main .project-row .project-result { border-top: 0; padding-top: 0; margin-top: 8px; }
+@media (min-width: 781px) and (max-height: 820px) { .home-main .project-row, .home-main .project-row:first-child, .home-main .project-row:last-child { padding: 12px 0 8px !important; } }
