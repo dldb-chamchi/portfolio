@@ -329,8 +329,5 @@
 @media (max-width: 780px) { .etc-stack { grid-template-columns: 1fr; } }
 
 /* Project title is the single link; arrow signals it */
-.home-main .project-row h3 a::before { content: ""; }
-.home-main .project-row h3 a { display: inline; }
-.home-main .project-row h3 a span.arrow-mark { display: none; }
 .home-main .project-row h3::after { content: " →"; color: var(--accent); font-weight: 400; transition: margin-left .15s; }
 .home-main .project-row:hover h3::after { margin-left: 4px; }
