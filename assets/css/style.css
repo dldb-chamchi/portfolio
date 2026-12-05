@@ -374,3 +374,12 @@
 .pd-shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
 .pd-shots .shot:first-child { grid-column: 1 / -1; }
 @media (max-width: 780px) { .pd-list { grid-template-columns: 1fr; gap: 8px; } .pd-list dd { margin-bottom: 20px; } .pd-shots { grid-template-columns: 1fr; } }
+
+/* Project detail (flat): use the full width, stacked screenshots, calmer links */
+.content:has(.pd-flat) { max-width: 1400px; }
+.pd-flat { max-width: none; }
+.pd-list { grid-template-columns: 200px minmax(0, 1fr); }
+.pd-shots { grid-template-columns: 1fr; }
+.pd-shots .shot:first-child { grid-column: auto; }
+.pd-shots .shot img { width: 100%; max-height: none; }
+.pd-list .pd-links a { font-size: calc(15px + 3.5pt); font-weight: 500; }
