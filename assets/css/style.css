@@ -345,3 +345,4 @@
 @media (max-width: 780px) { .project-shots { grid-template-columns: 1fr; } }
 .shot.wide { grid-column: 1 / -1; }
 .shot img { background: #16191c; }
+.shot.wide img { max-height: 70vh; width: auto; max-width: 100%; margin: 0 auto 0 0; }
