@@ -290,3 +290,19 @@
 .home-main .project-row h3 { margin: 4px 0 8px; }
 .home-main .project-row .project-result { border-top: 0; padding-top: 0; margin-top: 8px; }
 @media (min-width: 781px) and (max-height: 820px) { .home-main .project-row, .home-main .project-row:first-child, .home-main .project-row:last-child { padding: 12px 0 8px !important; } }
+
+/* Home: larger section titles and timeline */
+.home-main .slide .section-head h2 { font-size: clamp(32px, 3.2vw, 46px); letter-spacing: -.04em; }
+.home-main .slide .section-head a { font-size: calc(14px + 3.5pt); }
+.home-main .timeline-item, .home-main .timeline-item:nth-child(even) { grid-template-columns: 280px minmax(0, 1fr); gap: 4px 32px; margin-bottom: 30px; }
+.home-main .timeline-date { font-size: clamp(26px, 2.4vw, 34px); }
+.home-main .timeline-end { font-size: calc(14px + 3.5pt); }
+.home-main .timeline-content p { font-size: clamp(21px, 1.9vw, 27px); font-weight: 600; }
+.home-main .timeline-link { font-size: calc(14px + 3.5pt); }
+.home-main .timeline-item::after { top: 18px; }
+@media (max-width: 780px) {
+  .home-main .timeline-item, .home-main .timeline-item:nth-child(even) { grid-template-columns: 1fr; }
+}
+@media (min-width: 781px) and (max-height: 820px) {
+  .home-main .timeline-item, .home-main .timeline-item:nth-child(even) { margin-bottom: 18px; }
+}
