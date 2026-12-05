@@ -383,3 +383,8 @@
 .pd-shots .shot:first-child { grid-column: auto; }
 .pd-shots .shot img { width: 100%; max-height: none; }
 .pd-list .pd-links a { font-size: calc(15px + 3.5pt); font-weight: 500; }
+
+/* Detail links: small, regular weight */
+.pd-list dd .pd-links a { font-size: calc(12px + 3.5pt); font-weight: 400; text-decoration: none; }
+.pd-list dd .pd-links a:hover { text-decoration: underline; }
+.pd-list dd .pd-links { line-height: 1.75; }
