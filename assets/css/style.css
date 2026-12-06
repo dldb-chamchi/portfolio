@@ -390,3 +390,6 @@
 .pd-list dd .pd-links { line-height: 1.75; }
 
 
+
+/* Home project cards: no title arrow */
+.home-main .project-row h3::after { content: none; }
