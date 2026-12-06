@@ -398,3 +398,4 @@
 .pd-shots.pd-shots-phone { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
 .pd-shots-phone .shot img { background: #fff; }
 @media (max-width: 780px) { .pd-shots.pd-shots-phone { grid-template-columns: 1fr; } }
+.pd-shots-phone .shot img.trim-bottom { aspect-ratio: 402 / 1290; object-fit: cover; object-position: top; }
